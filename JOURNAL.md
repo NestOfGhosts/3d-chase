@@ -63,7 +63,7 @@ Finish chassis, start shopping, start readme, start contemplating screw choices,
 
 **3.63h**
 
-Had to rewire it several time because:
+Had to rewire it several time because: 
 - Im an idiot and i couldnt even understand the instructables or claudes explaination of the led matrix
 - I forgot that leds need resistors D:
 
@@ -75,7 +75,7 @@ I finalized bom and continued readme
 
 **0.8h**
 
-# CODINGSS
+# CODINGSS 
 ## Majority time tracked by hackatime.
 
 First issue:
